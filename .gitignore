@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML / experiment tracking
+mlruns/
+data_cache/
+*.ckpt
+*.pth
+*.h5
+*.pkl
+*.joblib
+
+# Documents (excluded per project policy)
+*.doc
+*.docx
+*.pdf
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.odt
+~$*
+
+# EndNote
+*.enl
+*.Data/
+*.ris
+*.xml
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS junk
+$RECYCLE.BIN/
+
+# Paper artifacts / research outputs
+outputs/
+*_paper_*.png
+*_paper_*.pdf
+iea_automl_*_diagram*.png
+iea_automl_*_diagram*.pdf
+automl_problem_*.png
+generate_paper.py
+generate_iea_diagram.py
+generate_q1_diagram.py
+
